@@ -8,7 +8,7 @@
 <a href="mailto:nahom6297@gmail.com?subject=Hi%20Nahom"><img src="https://img.shields.io/badge/Email-nahom6297%40gmail.com-f97316?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 <a href="https://github.com/NahomTM"><img src="https://komarev.com/ghpvc/?username=NahomTM&style=for-the-badge&color=f97316&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views" /></a>
 
-<img src="./assets/divider.svg" width="100%" />
+<a href="https://github.com/NahomTM"><img src="./assets/divider.svg" width="100%" /></a>
 
 ## Systems I've architected
 
@@ -18,21 +18,21 @@
 
 <sub>Most of my work lives in private client repos. <a href="mailto:nahom6297@gmail.com?subject=Walkthrough%20request">Ask me for a walkthrough</a>.</sub>
 
-<img src="./assets/divider.svg" width="100%" />
+<a href="https://github.com/NahomTM"><img src="./assets/divider.svg" width="100%" /></a>
 
 ## Under the hood
 
-<img src="./assets/architecture.svg" width="100%" alt="System maps: #UTOPIA, LoomStack, MI EOMS" />
+<a href="https://nahomtm.vercel.app"><img src="./assets/architecture.svg" width="100%" alt="System maps: #UTOPIA, LoomStack, MI EOMS" /></a>
 
-<img src="./assets/divider.svg" width="100%" />
+<a href="https://github.com/NahomTM"><img src="./assets/divider.svg" width="100%" /></a>
 
 ## Toolbox
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,php,react,nextjs,nodejs,tailwind,django,laravel,postgres,prisma,supabase,aws,docker,vercel,cloudflare,git&perline=9" alt="Tech stack" />
+<a href="https://nahomtm.vercel.app"><img src="https://skillicons.dev/icons?i=ts,js,python,php,react,nextjs,nodejs,tailwind,django,laravel,postgres,prisma,supabase,aws,docker,vercel,cloudflare,git&perline=9" alt="Tech stack" /></a>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/NahomTM/NahomTM/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
+<a href="https://github.com/NahomTM"><img src="https://raw.githubusercontent.com/NahomTM/NahomTM/output/github-snake-dark.svg" width="100%" alt="Contribution snake" /></a>
 
 <a href="mailto:nahom6297@gmail.com?subject=Let%27s%20build%20something"><img src="./assets/footer.svg" width="100%" alt="Get in touch" /></a>
 
