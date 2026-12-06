@@ -1,115 +1,391 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="440" viewBox="0 0 1000 440">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="460" viewBox="0 0 1000 460">
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#30363d"/></pattern>
     <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1000" height="440" rx="18" fill="#0d1117"/>
-  <rect width="1000" height="440" rx="18" fill="url(#dots)" opacity="0.6"/>
-  <rect x="0.75" y="0.75" width="998.5" height="438.5" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/>
-  <text x="36" y="44" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" fill="#f97316" letter-spacing="2.5">#UTOPIA · SYSTEM MAP</text>
-  <text x="964" y="44" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">npm workspaces monorepo</text>
+  <rect width="1000" height="460" rx="18" fill="#0d1117"/>
+  <rect width="1000" height="460" rx="18" fill="url(#dots)" opacity="0.6"/>
+  <rect x="0.75" y="0.75" width="998.5" height="458.5" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/>
   
-    <path id="p0" d="M164,134 C164,174 500,160 500,200" fill="none" stroke="#30363d" stroke-width="1.6"/>
-    <path d="M164,134 C164,174 500,160 500,200" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
-      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
-    </path>
-    <circle r="4" fill="#fbbf24">
-      <animateMotion dur="2.4s" begin="0.00s" repeatCount="indefinite"><mpath href="#p0"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
-    </circle>
-    <path id="p1" d="M388,134 C388,174 500,160 500,200" fill="none" stroke="#30363d" stroke-width="1.6"/>
-    <path d="M388,134 C388,174 500,160 500,200" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
-      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
-    </path>
-    <circle r="4" fill="#fbbf24">
-      <animateMotion dur="2.9s" begin="0.37s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="0.37s" repeatCount="indefinite"/>
-    </circle>
-    <path id="p2" d="M612,134 C612,174 500,160 500,200" fill="none" stroke="#30363d" stroke-width="1.6"/>
-    <path d="M612,134 C612,174 500,160 500,200" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
-      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
-    </path>
-    <circle r="4" fill="#fbbf24">
-      <animateMotion dur="3.4s" begin="0.74s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="0.74s" repeatCount="indefinite"/>
-    </circle>
-    <path id="p3" d="M836,134 C836,174 500,160 500,200" fill="none" stroke="#30363d" stroke-width="1.6"/>
-    <path d="M836,134 C836,174 500,160 500,200" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
-      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
-    </path>
-    <circle r="4" fill="#fbbf24">
-      <animateMotion dur="2.4s" begin="1.11s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="1.11s" repeatCount="indefinite"/>
-    </circle>
-    <path id="p4" d="M500,266 C500,300 240,302 240,336" fill="none" stroke="#30363d" stroke-width="1.6"/>
-    <path d="M500,266 C500,300 240,302 240,336" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
-      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
-    </path>
-    <circle r="4" fill="#fbbf24">
-      <animateMotion dur="2.9s" begin="1.48s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="1.48s" repeatCount="indefinite"/>
-    </circle>
-    <path id="p5" d="M500,266 C500,300 500,302 500,336" fill="none" stroke="#30363d" stroke-width="1.6"/>
-    <path d="M500,266 C500,300 500,302 500,336" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
-      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
-    </path>
-    <circle r="4" fill="#fbbf24">
-      <animateMotion dur="3.4s" begin="1.85s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="1.85s" repeatCount="indefinite"/>
-    </circle>
-    <path id="p6" d="M500,266 C500,300 760,302 760,336" fill="none" stroke="#30363d" stroke-width="1.6"/>
-    <path d="M500,266 C500,300 760,302 760,336" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
-      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
-    </path>
-    <circle r="4" fill="#fbbf24">
-      <animateMotion dur="2.4s" begin="2.22s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="2.22s" repeatCount="indefinite"/>
-    </circle>
+    <g transform="translate(36,0)">
+      <text y="48" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#8b949e">#UTOPIA</text>
+      <text y="48" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#f97316" opacity="1">#UTOPIA
+        <animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.3183;0.3333;0.9850;1"/></text>
+      <rect y="58" width="66.80000000000001" height="2" rx="1" fill="#30363d"/>
+      <rect y="58" height="2" rx="1" fill="#f97316" width="0">
+        <animate attributeName="width" dur="21s" repeatCount="indefinite"
+          values="0;0;66.8;0;0" keyTimes="0;0.0000;0.3323;0.3333;1"/>
+      </rect>
+    </g>
+    <g transform="translate(130.8,0)">
+      <text y="48" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#8b949e">LOOMSTACK</text>
+      <text y="48" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#f97316" opacity="0">LOOMSTACK
+        <animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3183;0.3333;0.6517;0.6667;1"/></text>
+      <rect y="58" width="83.60000000000001" height="2" rx="1" fill="#30363d"/>
+      <rect y="58" height="2" rx="1" fill="#f97316" width="0">
+        <animate attributeName="width" dur="21s" repeatCount="indefinite"
+          values="0;0;83.6;0;0" keyTimes="0;0.3333;0.6657;0.6667;1"/>
+      </rect>
+    </g>
+    <g transform="translate(242.40000000000003,0)">
+      <text y="48" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#8b949e">MI EOMS</text>
+      <text y="48" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#f97316" opacity="0">MI EOMS
+        <animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6517;0.6667;0.9850;1.0000;1"/></text>
+      <rect y="58" width="66.80000000000001" height="2" rx="1" fill="#30363d"/>
+      <rect y="58" height="2" rx="1" fill="#f97316" width="0">
+        <animate attributeName="width" dur="21s" repeatCount="indefinite"
+          values="0;0;66.8;0;0" keyTimes="0;0.6667;0.9990;1.0000;1"/>
+      </rect>
+    </g>
   
-    <g transform="translate(66,76)">
+  <g opacity="1">
+    <animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.3183;0.3333;0.9850;1"/>
+    <text x="964" y="48" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">npm workspaces monorepo</text>
+    
+      <path id="p0_0" d="M164,154 C164,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M164,154 C164,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="0.00s" repeatCount="indefinite"><mpath href="#p0_0"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p0_1" d="M388,154 C388,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M388,154 C388,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="0.37s" repeatCount="indefinite"><mpath href="#p0_1"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="0.37s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p0_2" d="M612,154 C612,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M612,154 C612,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="3.4s" begin="0.74s" repeatCount="indefinite"><mpath href="#p0_2"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="0.74s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p0_3" d="M836,154 C836,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M836,154 C836,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="1.11s" repeatCount="indefinite"><mpath href="#p0_3"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="1.11s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p0_4" d="M500,288 C500,322 230,322 230,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 230,322 230,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="1.48s" repeatCount="indefinite"><mpath href="#p0_4"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="1.48s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p0_5" d="M500,288 C500,322 500,322 500,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 500,322 500,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="3.4s" begin="1.85s" repeatCount="indefinite"><mpath href="#p0_5"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="1.85s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p0_6" d="M500,288 C500,322 770,322 770,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 770,322 770,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="2.22s" repeatCount="indefinite"><mpath href="#p0_6"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="2.22s" repeatCount="indefinite"/>
+      </circle>
+    
+    <g transform="translate(66,96)">
       <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
       <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Marketing site</text>
       <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">apps/site</text>
     </g>
-    <g transform="translate(290,76)">
+    <g transform="translate(290,96)">
       <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
       <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Traveller site</text>
       <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">apps/travel</text>
     </g>
-    <g transform="translate(514,76)">
+    <g transform="translate(514,96)">
       <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
       <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Business dashboard</text>
       <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">apps/business</text>
     </g>
-    <g transform="translate(738,76)">
+    <g transform="translate(738,96)">
       <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
       <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Staff console</text>
       <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">apps/admin</text>
     </g>
-  <g filter="url(#glow)">
-    <g transform="translate(380,200)">
-      <rect width="240" height="66" rx="12" fill="#161b22" stroke="#f97316" stroke-width="2"/>
-      <text x="120" y="31" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Hono API</text>
-      <text x="120" y="50" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">one API · web now, mobile next</text>
+    <g filter="url(#glow)">
+    <g transform="translate(365,222)">
+      <rect width="270" height="66" rx="12" fill="#161b22" stroke="#f97316" stroke-width="2"/>
+      <text x="135" y="31" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Hono API</text>
+      <text x="135" y="50" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">one API · web now, mobile next</text>
     </g></g>
-  <rect x="380" y="200" width="240" height="66" rx="12" fill="none" stroke="#f97316" stroke-width="2">
-    <animate attributeName="stroke-opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
-  </rect>
-  
-    <g transform="translate(120,336)">
+    <rect x="365" y="222" width="270" height="66" rx="12" fill="none" stroke="#f97316" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    
+    <g transform="translate(110,356)">
       <rect width="240" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
       <text x="120" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">PostgreSQL</text>
       <text x="120" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">tenant-scoped rows</text>
     </g>
-    <g transform="translate(380,336)">
+    <g transform="translate(380,356)">
       <rect width="240" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
       <text x="120" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">AI trip planner</text>
       <text x="120" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">guardrails in code</text>
     </g>
-    <g transform="translate(640,336)">
+    <g transform="translate(650,356)">
       <rect width="240" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
       <text x="120" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Notify outbox</text>
       <text x="120" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">email · Telegram</text>
     </g>
-  <text x="500" y="426" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">every business query is filtered by row id + business id · staff open personal data only with a reason · every action audit-logged</text>
+    <text x="500" y="444" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">every business query is filtered by row id + business id · staff open personal data only with a reason · every action audit-logged</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3183;0.3333;0.6517;0.6667;1"/>
+    <text x="964" y="48" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">multi-workspace · invite-only</text>
+    
+      <path id="p1_0" d="M164,154 C164,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M164,154 C164,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="0.00s" repeatCount="indefinite"><mpath href="#p1_0"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p1_1" d="M388,154 C388,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M388,154 C388,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="0.37s" repeatCount="indefinite"><mpath href="#p1_1"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="0.37s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p1_2" d="M612,154 C612,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M612,154 C612,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="3.4s" begin="0.74s" repeatCount="indefinite"><mpath href="#p1_2"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="0.74s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p1_3" d="M836,154 C836,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M836,154 C836,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="1.11s" repeatCount="indefinite"><mpath href="#p1_3"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="1.11s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p1_4" d="M500,288 C500,322 161,322 161,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 161,322 161,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="1.48s" repeatCount="indefinite"><mpath href="#p1_4"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="1.48s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p1_5" d="M500,288 C500,322 387,322 387,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 387,322 387,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="3.4s" begin="1.85s" repeatCount="indefinite"><mpath href="#p1_5"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="1.85s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p1_6" d="M500,288 C500,322 613,322 613,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 613,322 613,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="2.22s" repeatCount="indefinite"><mpath href="#p1_6"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="2.22s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p1_7" d="M500,288 C500,322 839,322 839,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 839,322 839,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="2.59s" repeatCount="indefinite"><mpath href="#p1_7"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="2.59s" repeatCount="indefinite"/>
+      </circle>
+    
+    <g transform="translate(66,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Content pipeline</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">capture → publish</text>
+    </g>
+    <g transform="translate(290,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Editorial calendar</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">drag to reschedule</text>
+    </g>
+    <g transform="translate(514,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Analytics</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">per deliverable</text>
+    </g>
+    <g transform="translate(738,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Admin · RBAC</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">permission matrix</text>
+    </g>
+    <g filter="url(#glow)">
+    <g transform="translate(365,222)">
+      <rect width="270" height="66" rx="12" fill="#161b22" stroke="#f97316" stroke-width="2"/>
+      <text x="135" y="31" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Next.js server</text>
+      <text x="135" y="50" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">permission check on every action</text>
+    </g></g>
+    <rect x="365" y="222" width="270" height="66" rx="12" fill="none" stroke="#f97316" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    
+    <g transform="translate(61,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">PostgreSQL</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">Prisma · Better Auth</text>
+    </g>
+    <g transform="translate(287,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">YouTube Analytics</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">OAuth per workspace</text>
+    </g>
+    <g transform="translate(513,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Gemini analyst</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">metrics + thumbnails</text>
+    </g>
+    <g transform="translate(739,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Google Calendar</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">daily digest</text>
+    </g>
+    <text x="500" y="444" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">roles are built from create/read/update/delete rights per feature · enforced in the UI and on the server</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6517;0.6667;0.9850;1.0000;1"/>
+    <text x="964" y="48" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">13 modules · fully custom roles</text>
+    
+      <path id="p2_0" d="M164,154 C164,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M164,154 C164,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="0.00s" repeatCount="indefinite"><mpath href="#p2_0"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p2_1" d="M388,154 C388,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M388,154 C388,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="0.37s" repeatCount="indefinite"><mpath href="#p2_1"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="0.37s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p2_2" d="M612,154 C612,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M612,154 C612,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="3.4s" begin="0.74s" repeatCount="indefinite"><mpath href="#p2_2"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="0.74s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p2_3" d="M836,154 C836,194 500,182 500,222" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M836,154 C836,194 500,182 500,222" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="1.11s" repeatCount="indefinite"><mpath href="#p2_3"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="1.11s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p2_4" d="M500,288 C500,322 161,322 161,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 161,322 161,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="1.48s" repeatCount="indefinite"><mpath href="#p2_4"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="1.48s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p2_5" d="M500,288 C500,322 387,322 387,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 387,322 387,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="3.4s" begin="1.85s" repeatCount="indefinite"><mpath href="#p2_5"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" begin="1.85s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p2_6" d="M500,288 C500,322 613,322 613,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 613,322 613,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.4s" begin="2.22s" repeatCount="indefinite"><mpath href="#p2_6"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="2.22s" repeatCount="indefinite"/>
+      </circle>
+      <path id="p2_7" d="M500,288 C500,322 839,322 839,356" fill="none" stroke="#30363d" stroke-width="1.6"/>
+      <path d="M500,288 C500,322 839,322 839,356" fill="none" stroke="#f97316" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#fbbf24">
+        <animateMotion dur="2.9s" begin="2.59s" repeatCount="indefinite"><mpath href="#p2_7"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.9s" begin="2.59s" repeatCount="indefinite"/>
+      </circle>
+    
+    <g transform="translate(66,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Schools &amp; terms</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">classes · courses</text>
+    </g>
+    <g transform="translate(290,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Students</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">enrollment · attendance</text>
+    </g>
+    <g transform="translate(514,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Events</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">plan · review · assign lead</text>
+    </g>
+    <g transform="translate(738,96)">
+      <rect width="196" height="58" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="98" y="27" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Certificates</text>
+      <text x="98" y="46" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">award · revoke</text>
+    </g>
+    <g filter="url(#glow)">
+    <g transform="translate(365,222)">
+      <rect width="270" height="66" rx="12" fill="#161b22" stroke="#f97316" stroke-width="2"/>
+      <text x="135" y="31" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Permission layer</text>
+      <text x="135" y="50" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">proxy → data layer → page → action</text>
+    </g></g>
+    <rect x="365" y="222" width="270" height="66" rx="12" fill="none" stroke="#f97316" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    
+    <g transform="translate(61,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">PostgreSQL</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">Prisma · JWT sessions</text>
+    </g>
+    <g transform="translate(287,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Roles editor</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">pick rights per module</text>
+    </g>
+    <g transform="translate(513,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Audit log</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">who did what, when</text>
+    </g>
+    <g transform="translate(739,356)">
+      <rect width="200" height="62" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+      <text x="100" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Notifications</text>
+      <text x="100" y="48" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11" fill="#8b949e">per user</text>
+    </g>
+    <text x="500" y="444" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">every capability is a permission (module.action) · checked at the proxy, the data layer, the page and every server action</text>
+  </g>
 </svg>
