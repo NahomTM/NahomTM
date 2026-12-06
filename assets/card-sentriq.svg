@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="232" viewBox="0 0 480 232">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="232">
+      <stop offset="0" stop-color="#30363d"/><stop offset="0.4" stop-color="#30363d"/>
+      <stop offset="0.5" stop-color="#f97316"/><stop offset="0.6" stop-color="#30363d"/><stop offset="1" stop-color="#30363d"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 240 116;360 240 116" dur="7s" begin="3.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow" cx="0.12" cy="0.2" r="0.6"><stop offset="0" stop-color="#c2410c" stop-opacity="0.28"/><stop offset="1" stop-color="#c2410c" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="480" height="232" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="480" height="232" fill="url(#bg)"/>
+    <rect width="480" height="232" fill="url(#glow)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" begin="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-200" y="-60" width="140" height="352" fill="url(#shine)" transform="rotate(18)">
+      <animate attributeName="x" values="-260;-260;600" keyTimes="0;0.7;1" dur="6s" begin="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="478" height="230" rx="15" fill="none" stroke="url(#edge)" stroke-width="2"/>
+
+  <rect x="28" y="26" width="48" height="48" rx="12" fill="#21262d" stroke="#30363d"/>
+  <text x="52" y="58" text-anchor="middle" font-size="24">🛡️</text>
+  <text x="92" y="44" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="11.5" fill="#f97316" letter-spacing="2">WORKFORCE GOVERNANCE</text>
+  <text x="92" y="69" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="700" fill="#e6edf3">SentriQ</text>
+
+  <g transform="translate(442,40)">
+    <circle r="5" fill="#f97316"/>
+    <circle r="5" fill="none" stroke="#f97316" stroke-width="2">
+      <animate attributeName="r" values="5;14" dur="2s" begin="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" begin="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="28" y="116" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">Face-verified attendance for construction sites, a rules</text>
+  <text x="28" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">engine that blocks bad scans, offline-first sync.</text>
+  <g transform="translate(28,186)"><rect width="93" height="24" rx="12" fill="#21262d" stroke="#30363d"/>
+      <text x="46.5" y="16.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#e6edf3">Biometrics</text></g><g transform="translate(129,186)"><rect width="107.19999999999999" height="24" rx="12" fill="#21262d" stroke="#30363d"/>
+      <text x="53.599999999999994" y="16.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#e6edf3">Rules engine</text></g><g transform="translate(244.2,186)"><rect width="114.3" height="24" rx="12" fill="#21262d" stroke="#30363d"/>
+      <text x="57.15" y="16.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#e6edf3">Offline-first</text></g>
+</svg>

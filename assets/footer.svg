@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
+  <defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#c2410c"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+  <path fill="url(#w)" opacity="0.35">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+      M0,60 C250,20 500,100 750,50 C870,25 950,40 1000,55 V120 H0Z;
+      M0,50 C220,90 520,20 760,70 C880,95 950,60 1000,45 V120 H0Z;
+      M0,60 C250,20 500,100 750,50 C870,25 950,40 1000,55 V120 H0Z"/>
+  </path>
+  <path fill="url(#w)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="
+      M0,80 C200,55 450,110 700,75 C850,55 940,70 1000,80 V120 H0Z;
+      M0,75 C260,100 480,55 720,90 C860,105 950,80 1000,72 V120 H0Z;
+      M0,80 C200,55 450,110 700,75 C850,55 940,70 1000,80 V120 H0Z"/>
+  </path>
+  <text x="500" y="106" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="13" fill="#fff" letter-spacing="3">BUILT IN ADDIS ABABA · ETHIOPIA</text>
+</svg>
